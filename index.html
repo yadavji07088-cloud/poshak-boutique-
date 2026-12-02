@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>POSHAK BOUTIQUE | The Art of Elegance</title>
+<meta name="description" content="Discover elegant Indian ethnic fashion, designer outfits and bridal collections at Poshak Boutique.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--cream:#f8f5ef;
+--white:#fffdf9;
+--burgundy:#782b39;
+--gold:#b18b58;
+--dark:#292321;
+--muted:#817873;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{scroll-behavior:smooth}
+
+body{
+background:var(--cream);
+color:var(--dark);
+font-family:'Montserrat',sans-serif;
+overflow-x:hidden;
+}
+
+a{text-decoration:none;color:inherit}
+
+img{display:block;max-width:100%}
+
+.topbar{
+background:var(--burgundy);
+color:white;
+text-align:center;
+padding:10px;
+font-size:10px;
+letter-spacing:3px;
+}
+
+header{
+height:85px;
+padding:0 7%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+background:var(--white);
+border-bottom:1px solid #e9e0d5;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.brand{
+font-family:'Cormorant Garamond',serif;
+font-size:32px;
+font-weight:700;
+letter-spacing:3px;
+color:var(--burgundy);
+}
+
+.brand small{
+display:block;
+font-family:Montserrat,sans-serif;
+font-size:8px;
+letter-spacing:5px;
+text-align:center;
+color:var(--gold);
+margin-top:-3px;
+}
+
+nav{
+display:flex;
+gap:32px;
+}
+
+nav a{
+font-size:10px;
+letter-spacing:1.5px;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{color:var(--burgundy)}
+
+.header-btn{
+background:var(--burgundy);
+color:white;
+padding:14px 22px;
+font-size:10px;
+letter-spacing:1.5px;
+transition:.3s;
+}
+
+.header-btn:hover{
+background:var(--gold);
+}
+
+.hero{
+min-height:690px;
+display:grid;
+grid-template-columns:1fr 1fr;
+background:var(--white);
+}
+
+.hero-content{
+padding:100px 10% 90px 14%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:flex-start;
+}
+
+.eyebrow{
+color:var(--gold);
+font-size:10px;
+font-weight:700;
+letter-spacing:4px;
+margin-bottom:25px;
+}
+
+.hero h1{
+font-family:'Cormorant Garamond',serif;
+font-size:clamp(55px,7vw,92px);
+line-height:.94;
+font-weight:500;
+color:var(--burgundy);
+}
+
+.hero h1 em{
+font-weight:400;
+color:var(--dark);
+}
+
+.hero p{
+color:var(--muted);
+font-size:12px;
+line-height:2.1;
+margin:30px 0;
+max-width:400px;
+}
+
+.primary-btn{
+display:inline-block;
+background:var(--burgundy);
+color:white;
+padding:17px 30px;
+font-size:10px;
+letter-spacing:2px;
+font-weight:600;
+transition:.3s;
+}
+
+.primary-btn:hover{
+background:var(--gold);
+transform:translateY(-3px);
+}
+
+.hero-image{
+position:relative;
+min-height:600px;
+overflow:hidden;
+background:#e9ded1;
+}
+
+.hero-image img{
+width:100%;
+height:100%;
+min-height:600px;
+object-fit:cover;
+object-position:center;
+}
+
+.hero-caption{
+position:absolute;
+bottom:35px;
+left:35px;
+background:var(--white);
+padding:18px 25px;
+font-family:'Cormorant Garamond',serif;
+font-size:23px;
+color:var(--burgundy);
+}
+
+.intro{
+padding:110px 8%;
+text-align:center;
+}
+
+.intro .eyebrow{margin-bottom:20px}
+
+.intro h2{
+font-family:'Cormorant Garamond',serif;
+font-size:52px;
+font-weight:500;
+color:var(--burgundy);
+margin-bottom:20px;
+}
+
+.intro p{
+max-width:600px;
+margin:auto;
+font-size:12px;
+line-height:2.2;
+color:var(--muted);
+}
+
+.line{
+height:1px;
+width:65px;
+background:var(--gold);
+margin:25px auto;
+}
+
+.collections{
+padding:80px 8%;
+background:#f0eae1;
+}
+
+.section-heading{
+text-align:center;
+margin-bottom:55px;
+}
+
+.section-heading .eyebrow{margin-bottom:15px}
+
+.section-heading h2{
+font-family:'Cormorant Garamond',serif;
+font-size:53px;
+font-weight:500;
+color:var(--burgundy);
+}
+
+.section-heading p{
+font-size:11px;
+color:var(--muted);
+margin-top:12px;
+}
+
+.collection-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.collection-card{
+position:relative;
+overflow:hidden;
+background:#e3d7ca;
+}
+
+.collection-card img{
+width:100%;
+height:440px;
+object-fit:cover;
+transition:transform .8s;
+}
+
+.collection-card:hover img{
+transform:scale(1.06);
+}
+
+.collection-info{
+position:absolute;
+bottom:0;
+left:0;
+width:100%;
+padding:35px 20px 25px;
+background:linear-gradient(transparent,#20130fbd);
+color:white;
+}
+
+.collection-info h3{
+font-family:'Cormorant Garamond',serif;
+font-size:32px;
+font-weight:500;
+}
+
+.collection-info p{
+font-size:9px;
+letter-spacing:2px;
+margin-top:8px;
+}
+
+.collection-info a{
+display:inline-block;
+margin-top:17px;
+font-size:9px;
+letter-spacing:2px;
+border-bottom:1px solid white;
+padding-bottom:5px;
+}
+
+.featured{
+padding:100px 8%;
+background:var(--white);
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.product-card{
+background:var(--cream);
+transition:.3s;
+}
+
+.product-card:hover{
+transform:translateY(-5px);
+}
+
+.product-card img{
+width:100%;
+height:360px;
+object-fit:cover;
+}
+
+.product-info{
+padding:23px;
+text-align:center;
+}
+
+.product-info h3{
+font-family:'Cormorant Garamond',serif;
+font-size:27px;
+font-weight:600;
+color:var(--burgundy);
+}
+
+.product-info p{
+font-size:10px;
+color:var(--muted);
+margin-top:8px;
+}
+
+.product-info a{
+display:inline-block;
+margin-top:17px;
+color:var(--gold);
+font-size:9px;
+letter-spacing:2px;
+font-weight:700;
+}
+
+.story{
+display:grid;
+grid-template-columns:1fr 1fr;
+background:#eee6dc;
+}
+
+.story-image{
+min-height:540px;
+}
+
+.story-image img{
+width:100%;
+height:100%;
+min-height:540px;
+object-fit:cover;
+}
+
+.story-content{
+padding:85px 12%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.story-content h2{
+font-family:'Cormorant Garamond',serif;
+font-size:55px;
+font-weight:500;
+line-height:1.05;
+color:var(--burgundy);
+margin:20px 0;
+}
+
+.story-content p{
+font-size:12px;
+color:var(--muted);
+line-height:2.2;
+margin-bottom:30px;
+}
+
+.story-content .primary-btn{
+align-self:flex-start;
+}
+
+.quote{
+padding:100px 10%;
+text-align:center;
+background:var(--burgundy);
+color:white;
+}
+
+.quote h2{
+font-family:'Cormorant Garamond',serif;
+font-size:48px;
+font-weight:400;
+font-style:italic;
+max-width:800px;
+margin:auto;
+line-height:1.2;
+}
+
+.quote p{
+color:#e4cda9;
+font-size:9px;
+letter-spacing:4px;
+margin-top:30px;
+}
+
+.contact{
+padding:100px 8%;
+background:var(--white);
+text-align:center;
+}
+
+.contact h2{
+font-family:'Cormorant Garamond',serif;
+font-size:55px;
+font-weight:500;
+color:var(--burgundy);
+margin:15px 0;
+}
+
+.contact>p{
+font-size:12px;
+line-height:2;
+color:var(--muted);
+margin-bottom:30px;
+}
+
+.contact-actions{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.whatsapp{
+background:#477b58;
+color:white;
+padding:17px 25px;
+font-size:10px;
+letter-spacing:1px;
+}
+
+.location{
+max-width:700px;
+margin:50px auto 0;
+padding:25px;
+border:1px solid #e5d9cb;
+text-align:left;
+}
+
+.location h3{
+font-family:'Cormorant Garamond',serif;
+font-size:27px;
+color:var(--burgundy);
+margin-bottom:15px;
+}
+
+.location p{
+font-size:11px;
+line-height:2;
+color:var(--muted);
+}
+
+footer{
+background:#302320;
+color:#e9ddd0;
+padding:65px 8% 25px;
+text-align:center;
+}
+
+footer .brand{color:#fff}
+
+footer .brand small{color:var(--gold)}
+
+footer p{
+font-size:10px;
+color:#c5b8ad;
+line-height:2;
+margin-top:15px;
+}
+
+.footer-links{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+margin:30px 0;
+}
+
+.footer-links a{
+font-size:9px;
+letter-spacing:1px;
+}
+
+.copyright{
+border-top:1px solid #57443d;
+padding-top:20px;
+margin-top:35px;
+font-size:9px;
+color:#bba99a;
+}
+
+@media(max-width:850px){
+header{padding:15px 5%}
+nav{gap:15px}
+nav a{font-size:9px}
+.hero-content{padding:70px 8%}
+}
+
+@media(max-width:650px){
+header{
+height:75px;
+}
+nav{display:none}
+.brand{font-size:26px}
+.hero{
+grid-template-columns:1fr;
+}
+.hero-content{
+padding:80px 8%;
+}
+.hero-image,.hero-image img{
+min-height:490px;
+}
+.hero h1{font-size:68px}
+.intro{padding:75px 8%}
+.intro h2,.section-heading h2{font-size:42px}
+.collections,.featured{padding:75px 6%}
+.collection-grid,.product-grid{
+grid-template-columns:1fr;
+gap:20px;
+}
+.collection-card img{height:480px}
+.product-card img{height:420px}
+.story{grid-template-columns:1fr}
+.story-image,.story-image img{min-height:430px}
+.story-content{padding:70px 9%}
+.story-content h2{font-size:48px}
+.quote{padding:80px 8%}
+.quote h2{font-size:37px}
+.contact{padding:75px 7%}
+.contact h2{font-size:43px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+A CELEBRATION OF INDIAN ELEGANCE
+</div>
+
+<header>
+<a href="#home">
+<div class="brand">
+POSHAK
+<small>B O U T I Q U E</small>
+</div>
+</a>
+
+<nav>
+<a href="#home">HOME</a>
+<a href="#collections">COLLECTIONS</a>
+<a href="#featured">DESIGNS</a>
+<a href="#story">OUR STORY</a>
+<a href="#contact">CONTACT</a>
+</nav>
+
+<a href="#contact" class="header-btn">ENQUIRE NOW</a>
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+<div class="eyebrow">TIMELESS INDIAN FASHION</div>
+
+<h1>
+Elegance<br>
+<em>in every</em><br>
+detail.
+</h1>
+
+<p>
+Discover a world where traditional Indian artistry
+meets timeless elegance. Explore beautiful styles
+created to make every occasion memorable.
+</p>
+
+<a href="#collections" class="primary-btn">
+EXPLORE COLLECTIONS →
+</a>
+</div>
+
+<div class="hero-image">
+<img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=1200" alt="Indian ethnic fashion">
+<div class="hero-caption">A timeless expression of beauty.</div>
+</div>
+
+</section>
+
+<section class="intro">
+<div class="eyebrow">WELCOME TO POSHAK</div>
+<h2>Beauty Beyond Trends</h2>
+<div class="line"></div>
+<p>
+Fashion is more than what you wear. It is an expression
+of your individuality, culture and confidence.
+Discover an elegant approach to Indian fashion.
+</p>
+</section>
+
+<section class="collections" id="collections">
+
+<div class="section-heading">
+<div class="eyebrow">CURATED FOR YOU</div>
+<h2>Our Collections</h2>
+<p>Explore styles for your most special moments.</p>
+</div>
+
+<div class="collection-grid">
+
+<div class="collection-card">
+<img src="https://images.unsplash.com/photo-1583391733956-6c78276477e9?w=900" alt="Traditional Indian fashion">
+<div class="collection-info">
+<h3>Ethnic Elegance</h3>
+<p>TRADITIONAL BEAUTY</p>
+<a href="#contact">DISCOVER MORE ↗</a>
+</div>
+</div>
+
+<div class="collection-card">
+<img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=900" alt="Indian occasion wear">
+<div class="collection-info">
+<h3>Occasion Wear</h3>
+<p>MADE FOR MEMORIES</p>
+<a href="#contact">DISCOVER MORE ↗</a>
+</div>
+</div>
+
+<div class="collection-card">
+<img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=900" alt="Fashion accessories">
+<div class="collection-info">
+<h3>Elegant Details</h3>
+<p>THE FINISHING TOUCH</p>
+<a href="#contact">DISCOVER MORE ↗</a>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="featured" id="featured">
+
+<div class="section-heading">
+<div class="eyebrow">THE POSHAK EDIT</div>
+<h2>Discover Your Style</h2>
+<p>Beautiful inspirations for every occasion.</p>
+</div>
+
+<div class="product-grid">
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=800" alt="Ethnic fashion inspiration">
+<div class="product-info">
+<h3>Traditional Wear</h3>
+<p>Graceful styles inspired by tradition.</p>
+<a href="#contact">ENQUIRE ABOUT THIS STYLE →</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1583391733956-6c78276477e9?w=800" alt="Designer ethnic outfit">
+<div class="product-info">
+<h3>Designer Looks</h3>
+<p>Explore beautiful fashion inspirations.</p>
+<a href="#contact">ENQUIRE ABOUT THIS STYLE →</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800" alt="Elegant occasion wear">
+<div class="product-info">
+<h3>Special Occasions</h3>
+<p>Celebrate every moment in style.</p>
+<a href="#contact">ENQUIRE ABOUT THIS STYLE →</a>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="story" id="story">
+
+<div class="story-image">
+<img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=1000" alt="Indian fashion editorial">
+</div>
+
+<div class="story-content">
+<div class="eyebrow">THE POSHAK EXPERIENCE</div>
+<h2>Where Tradition Meets Modern Grace.</h2>
+<p>
+At Poshak Boutique, we celebrate the beauty of
+Indian fashion. Our design inspiration brings together
+cultural elegance and contemporary style.
+Visit us to explore the collection and discover
+something special for yourself.
+</p>
+<a href="#contact" class="primary-btn">GET IN TOUCH →</a>
+</div>
+
+</section>
+
+<section class="quote">
+<h2>
+“Elegance is not about being noticed.
+It is about being remembered.”
+</h2>
+<p>THE POSHAK PHILOSOPHY</p>
+</section>
+
+<section class="contact" id="contact">
+
+<div class="eyebrow">LET'S CONNECT</div>
+<h2>Find Your Elegance</h2>
+<p>
+Have a style in mind? Contact Poshak Boutique
+for collection details and enquiries.
+</p>
+
+<div class="contact-actions">
+
+<a href="tel:+918287696834" class="primary-btn">
+CALL BOUTIQUE
+</a>
+
+<a href="https://wa.me/918287696834?text=Hello%20Poshak%20Boutique%2C%20I%20would%20like%20to%20know%20about%20your%20collection."
+class="whatsapp" target="_blank">
+WHATSAPP ENQUIRY
+</a>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Poshak+Boutique+Sector+40+Gurugram"
+class="primary-btn" target="_blank">
+GET DIRECTIONS
+</a>
+
+</div>
+
+<div class="location">
+<h3>Visit Our Boutique</h3>
+<p>
+Poshak Boutique<br>
+HUDA Market, Sector 40,<br>
+Gurugram, Haryana 122003, India
+</p>
+</div>
+
+</section>
+
+<footer>
+
+<div class="brand">
+POSHAK
+<small>B O U T I Q U E</small>
+</div>
+
+<p>THE ART OF ELEGANCE</p>
+
+<div class="footer-links">
+<a href="#home">HOME</a>
+<a href="#collections">COLLECTIONS</a>
+<a href="#featured">DESIGNS</a>
+<a href="#story">OUR STORY</a>
+<a href="#contact">CONTACT</a>
+</div>
+
+<div class="copyright">
+© 2026 POSHAK BOUTIQUE. ALL RIGHTS RESERVED.
+<br>
+Website concept. Store details and collection require owner approval.
+</div>
+
+</footer>
+
+</body>
+</html>
